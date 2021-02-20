@@ -1,6 +1,11 @@
 * ***Atom*** &mdash; Basic unit of information for the graph, has attributes including edges.
 * [***Cache***](Cache) &mdash; Cache database, a temporary storage of browsing information
+* ***Directory*** &mdash; A directory in the drive's filesystem (or zip-file TODO).
+* ***Document*** &mdash; A collection of fragments with the same key, will be treated as the same document.
+* ***Folder*** &mdash; A collection of documents, all directories with the same key will be treated as the same folder.
+* ***Fragment*** &mdash; A file on the drive (or zip-file TODO), the basic unit for the fusion
+* ***Fusion*** &mdash; Process of combining multiple bits of data into a singular perspective.
 * ***Graph*** &mdash; Collection of nodes/edges, spread across the files.
-* ***Key*** &mdash; Identifier to a resource.  For a file, it's relative to the roots.
+* ***Key*** &mdash; Case INSENSITIVE identifier to a resource.  For a file, it's relative to the roots.
 * ***Root*** &mdash; A directory/zipfile that contains the files/data of the workspace/project.  More than one root can be defined for a workspace/project.
 * [***Workspace***](Workspace) &mdash; The project/workspace of interest to the user.
