@@ -9,4 +9,5 @@
 * ***Key*** &mdash; Case INSENSITIVE identifier to a resource.  For a file, it's relative to the roots.
 * ***Leaf*** &mdash; Page in the user-wiki
 * ***Root*** &mdash; A directory/zipfile that contains the files/data of the workspace/project.  More than one root can be defined for a workspace/project.
+* ***Server*** &mdash; Executable that builds the cache, serves up the web aspect.
 * [***Workspace***](Workspace) &mdash; The project/workspace of interest to the user.
