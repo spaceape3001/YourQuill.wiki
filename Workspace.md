@@ -14,7 +14,7 @@ Parts of a quill file:
 * ***Local User*** &mdash; This will be the user-of-record when changes are submitted locally
 * ***Log Dir*** &mdash; This is the location of the log directory, defaults to ``logs`` in temp.
 * ***Name*** &mdash; NAME of the project/workspace
-* ***Port*** &mdash; Port number for the server to be running on [0-65535], zero will use the hard-coded default.
+* ***Port*** &mdash; Port number for the server to be running on [0-65535], zero will use the hard-coded default of 25505.  Different port numbers are recommended when having multiple workspaces on a computer.
 * ***Read Timeout*** &mdash; Server setting on when to shut off an over-active client.
 * ***Root*** &mdash; Directories/zips that are considered part of this project/workspace
 * ***Temp Directory*** &mdash; Directory for temporary runtime files, including logs, defaults to $tmpdir/yquill/$quill-dir-name
