@@ -1,5 +1,6 @@
 * ***Atom*** &mdash; Basic unit of information for the graph, has attributes including edges.
 * [***Cache***](Cache) &mdash; Cache, a temporary storage of browsing information
+* ***Class*** &mash; A classification of an atom.
 * ***Directory*** &mdash; A directory in the drive's filesystem (or zip-file TODO).
 * ***Document*** &mdash; A collection of fragments with the same key, will be treated as the same document.
 * ***Folder*** &mdash; A collection of documents, all directories with the same key will be treated as the same folder.
