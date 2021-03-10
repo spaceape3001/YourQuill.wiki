@@ -1,4 +1,4 @@
-A leaf is a page, with attributes, in the wiki.  A class-declaration will create an atom.  
+A leaf is a page, with attributes, in the wiki (stored as ``*.y`` file extension).  A class-declaration will create an atom.  
 
 The leaf file has the [StdFile](StdFile) format.  Attributes that start with '%' are considered system attributes, defined to have special meanings in the software.  At least one attribute is expected, that's the '%' for the title.
 
