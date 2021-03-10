@@ -29,3 +29,11 @@ Where the kin represents an edge that points from one character to another, and 
 
 Fusion of class definitions will aggregate the fields/source/derivations.  Name/plural attributes to a class definition are overridden depending on the order of the roots.
 
+### Folder
+
+ALL class definitions will reside in the ``.classes`` folder in the workspace.  All other folders will be ignored for this purpose.
+
+### Keys
+
+Class keys are the portion of the filename within the .classes folder.   So, ``Character.cls`` has a key of ``character``.  (Note, keys are case insensitive.)
+
