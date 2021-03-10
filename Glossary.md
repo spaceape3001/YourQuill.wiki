@@ -3,6 +3,7 @@
 * [***Class***](Class) &mdash; A classification of an atom.
 * ***Directory*** &mdash; A directory in the drive's filesystem (or zip-file TODO).
 * ***Document*** &mdash; A collection of fragments with the same key, will be treated as the same document.
+* [***Field***](Field) &mdash; Declared possible attribute to a [class](Class).
 * ***Folder*** &mdash; A collection of documents, all directories with the same key will be treated as the same folder.
 * ***Fragment*** &mdash; A file on the drive (or zip-file TODO), the basic unit for the fusion
 * ***Fusion*** &mdash; Process of combining multiple bits of data into a singular perspective.
