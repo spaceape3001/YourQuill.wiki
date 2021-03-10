@@ -37,3 +37,9 @@ ALL class definitions will reside in the ``.classes`` folder in the workspace.  
 
 Class keys are the portion of the filename within the .classes folder.   So, ``Character.cls`` has a key of ``character``.  (Note, keys are case insensitive.)
 
+### Icons
+
+(technically todo)
+
+Icons are stored in the ``.classes`` folder as ``${key}.svg``, ``${key}.png``, ``${key}.gif``, ``${key}.jpg``.  SVG are preferred for scalability.
+
