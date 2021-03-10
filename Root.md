@@ -1,8 +1,8 @@
 Roots are where keys in the graph database begin.  These are normally directories/folders on the filesystem, however, there is a desire to also support ZIP file (or other container formats).  For roots of operational projects, it'll contain a ``.yquill`` [***Workspace***](Workspace) file.
 
-Hidden files that start with a "." are reserved for configuration/quill use.
+### Hidden files
 
-### Common hidden files:
+Hidden files that start with a "." are reserved for configuration/quill use.  Common hidden files/folders include:
 
 * ``.background.jpg`` &mdash; One of the options for a default web background
 * ``.background.png`` &mdash; One of the options for a default web background
@@ -17,4 +17,3 @@ Hidden files that start with a "." are reserved for configuration/quill use.
 * ``.tags``` &mdash; Tags configuration folder
 * ``.yquill`` &mdash; Quill project configuration file
 * ``*/.folder`` &mdash; Folder configuration file, within the root structure.
-
