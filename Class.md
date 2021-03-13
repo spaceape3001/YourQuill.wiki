@@ -25,6 +25,18 @@ field   role
 ````
 Where the kin represents an edge that points from one character to another, and a reverse-kin relation can be typically be had.  (ie, sibling <=> sibling)
 
+#### Reverse Specifier
+
+This specifies the types of edges that typically *reverses* the association being made.  ie, parent <=> child.
+
+#### Source Specifier
+
+This specifies what types of atoms the edge is pointing *from*.  
+
+#### Target Specifier
+
+This specifies what types of atoms the edge is pointing *to*.
+
 ### Fusion
 
 Fusion of class definitions will aggregate the fields/source/derivations.  Name/plural attributes to a class definition are overridden depending on the order of the roots.
@@ -39,7 +51,17 @@ Class keys are the portion of the filename within the .classes folder.   So, ``C
 
 ### Icons
 
-(technically todo)
+(technically todo outside of server-startup)
 
-Icons are stored in the ``.classes`` folder as ``${key}.svg``, ``${key}.png``, ``${key}.gif``, ``${key}.jpg``.  SVG are preferred for scalability.
+Icons are stored in the ``.classes`` folder as ``${key}.${ext}`` where ``${key}`` is the class key and ``${ext}`` is the image format file extension.  SVG is preferred for scalability.
+
+### Use/Is
+
+The ``is`` in the example defines a relation where an atom of the derived class automatically is and fulfills the role of the base class.  Rules in this case.
+
+1.  ``is`` automatically chain, so a Character is derived from Entity which, in turn, is also an Named atom.
+2.  ``source`` will automatically import ***EXCEPT*** when source specifiers are given.
+3.  ``target`` will automatically import ***EXCEPT*** when target specifiers are given.
+4.  ``reverse`` will automatically import ***EXCEPT*** when reverse specifiers are given.
+5.  fields will automatically import
 
