@@ -1,4 +1,4 @@
-* [***Atom***](Atom) &mdash; Basic unit of information for the graph, has attributes including edges.
+* [***Atom***](Atom) &mdash; Basic unit of information for the graph, has properties including edges.
 * [***Cache***](Cache) &mdash; Cache, a temporary storage of browsing information
 * [***Class***](Class) &mdash; A classification of an atom.
 * ***Directory*** &mdash; A directory in the drive's filesystem (or zip-file TODO).
